@@ -4,9 +4,11 @@
 
 _This repository hosts the code of the algorithm implemented for our Master Thesis. We called it "EXPLORER" (EXPLanation Oriented query Reverse EngineeRing) since it aims at finding explanations of query answers using query reverse engineering._
 
-- [**Here are present all the results of our Experimental Study**](https://www.dropbox.com/s/pp9g1y73z1kct2r/tests_results.zip?dl=0)
+- [**Master Thesis**](https://www.dropbox.com/s/cmmkh1yie9uqeq4/Explaining%20Query%20Answers%20Using%20Query%20Reverse%20Engineering.pdf?dl=0)
 
-The following is the _Thesis Abstract_
+- [**Results of our Experimental Study**](https://www.dropbox.com/s/pp9g1y73z1kct2r/tests_results.zip?dl=0)
+
+### The following is the _Thesis Abstract_
 
   The aim of this thesis is to find ways to discover hidden relations among a set of data extracted from a database. This relation enquiry is helpful to understand if those extracted data have some distinctive characteristics and in particular to highlight if some unethical principles are present. Querying data from databases is very simple and fast. Database management systems (DBMS) allow users to extract data in a very efficient way. They are optimized to lower the latency of a data request and they are designed to allow data security and consistency. Given a query, the database management system analyses data, computes the result and delivers it to the user. Once the user has the result, s/he could be interested in knowing if some valuable relation is present among the elements of the result. In particular, it could be very useful to know if those tuples are related in some way or if some unethical principles, with respect to the rest of the database, are injected in the result. To perform a similar analysis, the user cannot rely on the DBMS since, typically, they do not offer such instruments. 
 
