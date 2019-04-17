@@ -6,6 +6,8 @@ _This repository hosts the code of the algorithm implemented for our Master Thes
 
 - [**Master Thesis**](https://www.dropbox.com/s/cmmkh1yie9uqeq4/Explaining%20Query%20Answers%20Using%20Query%20Reverse%20Engineering.pdf?dl=0)
 
+- [**Thesis Presentation**](https://www.dropbox.com/s/r58ob1pmcd4f28z/Master%20Thesis%20Presentation.pptx?dl=0)
+
 - [**Results of our Experimental Study**](https://www.dropbox.com/s/pp9g1y73z1kct2r/tests_results.zip?dl=0)
 
 ### The following is the _Thesis Abstract_
@@ -17,6 +19,7 @@ _This repository hosts the code of the algorithm implemented for our Master Thes
   This explanations-providing tool can also be thought as an extension of a DBMS that offers an analysis on query results
 every time the user is interested in having it. Moreover, the tool can also be used as a simple query reverse engineering method to infer equivalent queries. This allows our method to be useful for several purposes.
 
-  Keywords: EXPLORER; Explanation; Query by Example; Query by Output; Query reverse engineering; QRE; IEQ; at-least-one semantics.
+  #### Keywords: 
+EXPLORER; Explanations; Query by Example; Query by Output; Query reverse engineering; QRE; IEQ; at-least-one semantics.
 
 _[Alessandro Perini](https://github.com/perini93), [Andrea Pasquali](https://github.com/AndreaPasquali)_       
